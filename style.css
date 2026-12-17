@@ -1,0 +1,626 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f4ec;
+    color: #171717;
+}
+
+.header {
+    background-color: #111111;
+    color: #d4af63;
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d4af63;
+}
+
+.hero {
+    height: 520px;
+    background-image: linear-gradient(#00000073, #00000073);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+    position: relative;
+}
+
+.hero-text {
+    color: white;
+    max-width: 550px;
+}
+
+.small-heading {
+    color: #d4af63;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    line-height: 1.8;
+}
+
+.shop-btn {
+    display: inline-block;
+    background-color: #d4af63;
+    color: #111111;
+    padding: 14px 28px;
+    text-decoration: none;
+    margin-top: 25px;
+}
+
+.shop-btn:hover {
+    background-color: #ffffff;
+}
+
+.services {
+    padding: 70px 60px;
+    text-align: center;
+}
+
+.section-heading span {
+    color: #b18a40;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    margin: 10px 0 35px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.service-card {
+    background-color: white;
+    width: 33.3%;
+    padding-bottom: 25px;
+}
+
+.service-card h3{
+    padding-right: 200px;
+}
+
+.service-image {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+}
+
+.outfit {
+    background-image: url("pic_3.jpeg");
+    object-fit: contain;
+}
+
+.tailoring {
+    background-image: url("pic_4.jpg");
+}
+
+.accessories {
+    background-image: url("pic_7.jpg");
+}
+
+.service-card h3 {
+    font-family: 'Playfair Display', serif;
+    margin: 20px 0 10px;
+}
+
+.service-card span {
+    font-size: 13px;
+    padding: 0 15px;
+    width: 100%;
+    justify-self: start;
+}
+
+.footer {
+    background-color: #111111;
+    color: #d4af63;
+    text-align: center;
+    padding: 25px;
+    font-size: 12px;
+}
+
+
+
+
+
+
+.header {
+    background-color: #111111;
+    color: #d4af63;
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.about-banner {
+    height: 280px;
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding-top: 85px;
+}
+
+.about-banner h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    color: #d4af63;
+}
+
+.story {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 70px 60px;
+}
+
+.story-image {
+    width: 50%;
+    position: relative;
+}
+
+.story-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.story-text {
+    width: 50%;
+}
+
+.gold-text {
+    color: #b18a40;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.story-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.story-text p {
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.team {
+    background-color: #eee7d9;
+    padding: 70px 60px;
+    text-align: center;
+}
+
+.team-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.team-card {
+    background-color: white;
+    width: 33.3%;
+    padding-bottom: 25px;
+    position: relative;
+}
+
+.team-photo {
+    height: 650px;
+    position: relative;
+}
+
+.team-photo img {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover;
+}
+
+.team-card h3 {
+    font-family: 'Playfair Display', serif;
+    margin-top: 20px;
+}
+
+.team-card span {
+    font-size: 13px;
+    color: #777;
+    margin-top: 8px;
+}
+
+.opening-hours {
+    padding: 70px 60px;
+    text-align: center;
+}
+
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #171717;
+    color: #d4af63;
+}
+
+th, td {
+    padding: 18px;
+    border: 1px solid #ddd;
+}
+
+td {
+    font-size: 14px;
+}
+
+.footer {
+    background-color: #111111;
+    color: #d4af63;
+    text-align: center;
+    padding: 25px;
+    font-size: 12px;
+}
+
+
+
+
+
+
+
+.header {
+    background-color: #111111;
+    color: #d4af63;
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.service-banner {
+    height: 280px;
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding-top: 65px;
+}
+
+.service-banner span {
+    color: #d4af63;
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.service-banner h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.service-banner span {
+    font-size: 14px;
+}
+
+.product-section {
+    padding: 70px 60px;
+    background-color: #f8f4ec;
+}
+
+.product-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.product-card {
+    width: 31%;
+    background-color: white;
+    text-align: center;
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 20px 15px;
+}
+
+.product-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.product-info span {
+    font-size: 12px;
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.product-info h4 {
+    color: #b18a40;
+    font-size: 18px;
+}
+
+.footer {
+    background-color: #111111;
+    color: #d4af63;
+    text-align: center;
+    padding: 25px;
+    font-size: 12px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.header {
+    background-color: #111111;
+    color: #d4af63;
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.contact-banner {
+    height: 280px;
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding-top: 65px;
+}
+
+.contact-banner span {
+    color: #d4af63;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.contact-banner h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.contact-banner span {
+    font-size: 14px;
+}
+
+.contact-section {
+    display: flex;
+    gap: 50px;
+    padding: 70px 60px;
+    align-items: flex-start;
+}
+
+.contact-info {
+    width: 40%;
+}
+
+.contact-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.contact-info span {
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.info-details {
+    margin-top: 30px;
+}
+
+.info-details h3 {
+    color: #b18a40;
+    margin-top: 20px;
+}
+
+.form-container {
+    width: 60%;
+    background-color: white;
+    padding: 35px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.form-container h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 25px;
+}
+
+.form-container label {
+    display: block;
+    font-size: 13px;
+    margin: 15px 0 8px;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="tel"],
+.form-container input[type="date"],
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+}
+
+.form-container input:focus,
+.form-container select:focus,
+.form-container textarea:focus {
+    border-color: #b18a40;
+}
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.radio-group input {
+    accent-color: #b18a40;
+}
+
+.radio-group span {
+    font-size: 13px;
+    margin-right: 15px;
+}
+
+.check-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.check-group input {
+    accent-color: #b18a40;
+}
+
+.check-group span {
+    font-size: 12px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.form-buttons button {
+    padding: 13px 25px;
+    border: none;
+    background-color: #171717;
+    color: #d4af63;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-buttons button:hover {
+    background-color: #b18a40;
+    color: white;
+}
+
+.form-buttons button[type="reset"] {
+    background-color: #ddd;
+    color: #171717;
+}
+
+.footer {
+    background-color: #111111;
+    color: #d4af63;
+    text-align: center;
+    padding: 25px;
+    font-size: 12px;
+}
